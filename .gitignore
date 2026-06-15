@@ -1,0 +1,14 @@
+# Bảo mật: Không đưa file chứa API Key lên Git
+.env
+
+# File rác sinh ra khi chạy Python
+__pycache__/
+*.pyc
+
+# Database cục bộ (không cần đưa lên Git, người khác tải code về sẽ tự tạo sau)
+chroma_travel_db/
+
+# Các file log và file kết quả test tạm thời
+*.log
+gemini_response.txt
+gemini_vietnamese_response.txt
